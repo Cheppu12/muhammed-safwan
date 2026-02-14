@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Muhammed Safwan | Full-Stack Developer</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  font-family: 'Inter', sans-serif;
+  background: #0f172a;
+  color: #e2e8f0;
+  line-height: 1.6;
+}
+
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: auto;
+}
+
+section {
+  padding: 100px 0;
+}
+
+h1, h2, h3 {
+  font-weight: 700;
+}
+
+h1 { font-size: 56px; }
+h2 { font-size: 36px; margin-bottom: 20px; }
+
+p { color: #94a3b8; font-size: 18px; }
+
+.btn {
+  display: inline-block;
+  padding: 12px 28px;
+  border: 1px solid #3b82f6;
+  border-radius: 6px;
+  color: #3b82f6;
+  text-decoration: none;
+  font-weight: 600;
+  margin-top: 25px;
+  transition: 0.3s ease;
+}
+
+.btn:hover {
+  background: #3b82f6;
+  color: #0f172a;
+}
+
+/* HERO */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 50px;
+}
+
+.hero-text span {
+  color: #3b82f6;
+}
+
+.profile-img {
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 4px solid #3b82f6;
+  text-align: center;
+}
+
+.profile-name {
+  margin-top: 15px;
+  font-size: 20px;
+  font-weight: 600;
+  text-align: center;
+  color: #e2e8f0;
+}
+
+.profile-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* ABOUT */
+.about p {
+  max-width: 700px;
+}
+
+/* PROJECTS */
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+  margin-top: 40px;
+}
+
+.project-card {
+  background: #1e293b;
+  padding: 25px;
+  border-radius: 10px;
+  transition: 0.3s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+  border: 1px solid #3b82f6;
+}
+
+.project-card h3 {
+  margin-bottom: 10px;
+}
+
+/* CONTACT */
+.contact-links a {
+  display: block;
+  margin-bottom: 15px;
+  text-decoration: none;
+  color: #e2e8f0;
+  font-weight: 600;
+}
+
+.contact-links a span {
+  display: block;
+  font-size: 14px;
+  color: #94a3b8;
+  font-weight: 400;
+}
+
+.contact-links a:hover {
+  color: #3b82f6;
+}
+
+footer {
+  padding: 40px 0;
+  text-align: center;
+  font-size: 14px;
+  color: #64748b;
+  border-top: 1px solid #1e293b;
+}
+
+@media(max-width: 768px) {
+  .hero { flex-direction: column; text-align: center; }
+}
+</style>
+</head>
+<body>
+
+<section class="hero container">
+  <div class="hero-text">
+    <h1>I build <span>Real Systems</span></h1>
+    <p>Full-stack developer specializing in scalable e-commerce platforms, automation workflows, and modern Next.js applications.</p>
+    <a href="#contact" class="btn">Get In Touch</a>
+  </div>
+  <div style="display:flex; flex-direction:column; align-items:center;">
+    <div class="profile-img">
+      <img src="https://lh3.googleusercontent.com/pw/AP1GczMb8DmzEccgFT6zq3LbiJJNjqxh4FsnMFOSwPbmj72mUEStgJHNffh2Hkjnozdn2t1C0FSTZ47Sjdz4ntfVYfP5xNG9d-u8njsxt1K0ZrH4cOgv_jO5R-IXbPp2evc1CHnYMzd3D-BKLafFBDzuVDVMKQ=w913-h913-s-no-gm" alt="Muhammed Safwan">
+    </div>
+    <div class="profile-name">Muhammed Safwan</div>
+  </div>
+</section>
+
+<section class="about container">
+  <h2>About</h2>
+  <p>
+    I design and develop production-ready web applications focused on real business use cases. My expertise includes Next.js development, e-commerce system architecture, API integration, workflow automation, and I am currently studying n8n automation to build advanced no-code and low-code automation systems.
+  </p>
+</section>
+
+<section class="projects container">
+  <h2>Featured Projects</h2>
+  <div class="projects-grid">
+
+    <div class="project-card">
+      <h3>DQ-FIRST-PROJECT</h3>
+      <p>
+        My first development project. Built during my DQ journey using only HTML, CSS, and JavaScript. Focused on understanding core frontend fundamentals and structure.
+      </p>
+    </div>
+
+    <div class="project-card">
+      <h3>Floristic</h3>
+      <p>
+        A simple static website project built to practice layout structuring, styling consistency, and clean UI implementation.
+      </p>
+    </div>
+
+    <div class="project-card">
+      <h3>WASE</h3>
+      <p>
+        An e-commerce website currently in the development stage. Focused on scalable structure, commerce logic, and real-world online store implementation.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<section id="contact" class="contact container">
+  <h2>Get In Touch</h2>
+  <div class="contact-links">
+    <a href="https://github.com/muhammed-safwanp" target="_blank">
+      GitHub
+      <span>github.com/muhammed-safwanp</span>
+    </a>
+    <a href="https://www.linkedin.com/in/muhammed-safwan-1a0b052ba/" target="_blank">
+      LinkedIn
+      <span>linkedin.com/in/muhammed-safwan-1a0b052ba</span>
+    </a>
+    <a href="https://www.instagram.com/cheppu2004" target="_blank">
+      Instagram
+      <span>@cheppu2004</span>
+    </a>
+  </div>
+</section>
+
+<footer>
+  © 2026 Muhammed Safwan. All rights reserved.
+</footer>
+
+</body>
+</html>
